@@ -15,6 +15,7 @@ rpg-console is a simple console based role play game written in Java.
      1. Bonus Health (This will add to the base health),  
      1. Bonus Damage and (This will add to the damage you cause to an enemy) 
      1. Bonus Damage Variation (This will add to the random damage calculation factor)
+     1. My personal choice for above options can be 1, 2, 2
 * You will be shown the player statistics and a map of the realm. Have a careful look and start exploring. To move in the map simply use **A(Left)S(Down)D(Right)W(Up)**.
 * When you reach to an enemy location, you will be shown its statistics. Have a careful look and decide whether you want to fight or not.
 * You can go back to the **map** and **explore** other enemies.
