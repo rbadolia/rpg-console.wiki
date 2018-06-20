@@ -26,3 +26,8 @@ rpg-console is a simple console based role play game written in Java.
 * You can exit from the game anytime by pressing wrong options 5 times or choose an exit option from the menu. 
 * You can also **save** the state of the game and later reload the game from here.
 
+## Customizations - 
+* This game is configurable and you can control it via settings defined in **application.properties**.
+* The new realms can be made with new enemy character. This can be done in SerializationRealmConfigurationGenerator class and a call to main of this class will serialize the realm configuration. This configuration will be loaded at runtime in the world based on user selection.
+ 
+
