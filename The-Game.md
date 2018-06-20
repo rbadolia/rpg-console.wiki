@@ -28,6 +28,6 @@ rpg-console is a simple console based role play game written in Java.
 
 ## Customizations - 
 * This game is configurable and you can control it via settings defined in **application.properties**.
-* The new realms can be made with new enemy character. This can be done in SerializationRealmConfigurationGenerator class and a call to main of this class will serialize the realm configuration. This configuration will be loaded at runtime in the world based on user selection.
+* The new realms can be made with new enemy character. This can be done in **SerializationRealmConfigurationGenerator** class and a call to main of this class will serialize the realm configuration. This configuration will be loaded at runtime in the world based on user selection.
  
 
